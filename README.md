@@ -8,8 +8,9 @@ A simple interactive quiz application built using HTML, CSS, and JavaScript. Use
 - Restart quiz functionality
 - Simple and clean UI
 
-  ## Preview
-![Quiz](assets/screenshot.png)
+ ## Preview
+![Quiz Start](assets/quiz-start.png)
+![Quiz Result](assets/quiz-result.png)
 
 ## Run Locally
 Open index.html in your browser
